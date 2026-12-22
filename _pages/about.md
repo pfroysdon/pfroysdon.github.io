@@ -18,4 +18,4 @@ Patented inventor (2 issued, 5 pending), an avid engineer & researcher, a builde
 
 Dedicated to bridging fundamental science, advanced engineering, and real-world impact across national security and commercial innovation, with extensive experience designing, developing, testing, and deploying national-scale systems in the most demanding operational environments.
 
-His other interests include [competition aerobatics](https://youtu.be/ZwSUX-F_C_4).
+His other interests include [competition aerobatics](https://youtu.be/IF3Zr1Q0TV8).
